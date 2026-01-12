@@ -1,0 +1,8 @@
+{
+  "name": "Best Pacific Induction Portal",
+  "description": "A comprehensive induction and onboarding portal for Best Pacific Textiles Lanka, featuring content management for admins and interactive modules for new hires.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
